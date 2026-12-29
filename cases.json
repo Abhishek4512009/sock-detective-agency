@@ -1,0 +1,9 @@
+{
+  "open_cases": [
+    {"id": 1, "sock": "left striped sock", "last_seen": "laundry basket", "status": "under the sofa (probably)"},
+    {"id": 2, "sock": "the good pair, both of them", "last_seen": "Tuesday, bravely", "status": "dryer dimension"},
+    {"id": 3, "sock": "one novelty sock with a taco on it", "last_seen": "unknown", "status": "legendary"}
+  ],
+  "closed_cases": 0,
+  "dignity_remaining": "questionable"
+}
